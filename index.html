@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="description" content="2027년 1월 16일부터 19일까지 도쿄·요코하마 가족여행 일정">
+<title>Tokyo Family Trip 2027</title>
+<style>
+:root{--bg:#f5f5f7;--paper:#fff;--ink:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--blue:#0071e3;--bluebg:#edf5ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Pretendard","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.55;letter-spacing:-.02em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+.hero{padding:48px 0 28px}
+.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--blue)}
+h1{font-size:clamp(42px,10vw,66px);line-height:.98;letter-spacing:-.065em;margin:14px 0;font-weight:760}
+.subtitle{font-size:17px;color:var(--muted);margin:0}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px}
+.meta div{background:#fff;border-radius:15px;padding:13px 11px}
+.meta small{display:block;font-size:10px;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.meta strong{font-size:13px;line-height:1.35;display:block}
+.flights{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.flight{background:var(--ink);color:white;border-radius:17px;padding:15px}
+.flight small{font-size:10px;letter-spacing:.1em;color:#b7b7bd}
+.flight strong{display:block;font-size:22px;margin:4px 0}
+.flight span{font-size:12px;color:#e5e5ea}
+.nav{position:sticky;top:0;z-index:10;margin:0 -18px;padding:10px 18px;display:flex;gap:8px;overflow:auto;background:rgba(245,245,247,.9);backdrop-filter:blur(18px);border-bottom:1px solid rgba(210,210,215,.65)}
+.nav a{flex:none;padding:9px 14px;border-radius:999px;background:#e8e8ed;color:#424245;font-size:13px;font-weight:700}
+.nav a:active,.nav a:focus{background:var(--blue);color:#fff}
+.day{padding-top:34px;scroll-margin-top:75px}
+.day-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.day-no{font-size:11px;letter-spacing:.14em;color:var(--blue);font-weight:800}
+h2{font-size:clamp(28px,7vw,38px);letter-spacing:-.055em;line-height:1.08;margin:5px 0}
+.route{font-size:13px;color:var(--muted)}
+.date{white-space:nowrap;color:var(--muted);font-size:13px}
+.section{background:#fff;border-radius:22px;overflow:hidden}
+.intro{padding:17px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.timeline{padding:4px 17px 8px}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr) 72px;gap:9px;align-items:center;min-height:62px;padding:12px 0;border-bottom:1px solid #ededf0}
+.item:last-child{border-bottom:0}
+.time{font-size:14px;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
+.plan{font-size:15px;font-weight:570;line-height:1.4}
+.travel{text-align:right;font-size:12px;color:var(--blue);font-weight:750;white-space:nowrap}
+.empty{color:#b7b7bd;font-weight:500}
+.key .time,.key .plan{color:var(--blue);font-weight:800}
+.stay{margin-top:11px;padding:15px 17px;background:var(--bluebg);border-radius:16px;display:flex;justify-content:space-between;gap:12px}
+.stay small{display:block;color:#58728e;font-size:10px;font-weight:800;letter-spacing:.12em}
+.stay strong{font-size:14px}
+.stay span{font-size:12px;color:#58728e;white-space:nowrap}
+.details{margin-top:10px;background:#fff;border-radius:16px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:15px 17px;font-size:14px;font-weight:700;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";color:var(--blue);font-size:18px}
+details[open] summary:after{content:"−"}
+.detail-body{padding:14px 17px 17px;border-top:1px solid var(--line);font-size:14px;color:#424245}
+.detail-body p{margin:0 0 11px}
+.detail-body p:last-child{margin-bottom:0}
+.note{margin-top:12px;padding:16px 18px;background:var(--ink);color:white;border-radius:18px}
+.note small{display:block;color:#b7b7bd;font-size:10px;letter-spacing:.12em;font-weight:800}
+.note strong{display:block;font-size:23px;margin:4px 0}
+.note p{color:#d2d2d7;font-size:13px;margin:0}
+.footer{text-align:center;padding:34px 0;color:var(--muted);font-size:12px}
+.footer strong{display:block;color:var(--ink);font-size:15px;margin-bottom:5px}
+@media(max-width:430px){
+ .wrap{padding-left:14px;padding-right:14px}
+ .hero{padding-top:38px}
+ .meta{gap:6px}.meta div{padding:11px 8px}.meta strong{font-size:12px}
+ .flights{gap:7px}.flight{padding:13px 11px}.flight strong{font-size:20px}.flight span{font-size:11px}
+ .nav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+ .item{grid-template-columns:88px minmax(0,1fr) 62px;gap:7px;min-height:60px;padding:11px 0}
+ .time{font-size:12px}.plan{font-size:14px}.travel{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero" id="top">
+  <div class="eyebrow">FAMILY TRAVEL · JAPAN</div>
+  <h1>Tokyo &<br>Yokohama.</h1>
+  <p class="subtitle">2027년 1월 16일 — 1월 19일 · 3박 4일</p>
+  <div class="meta">
+    <div><small>TRAVELERS</small><strong>성인 2 · 초등 1 · 중등 1</strong></div>
+    <div><small>TRANSPORT</small><strong>렌터카 중심</strong></div>
+    <div><small>STAY</small><strong>마이하마 2박 · 요코하마 1박</strong></div>
+  </div>
+  <div class="flights">
+    <div class="flight"><small>OUTBOUND · 01.16</small><strong>TW0241</strong><span>인천 T1 08:35 → 나리타 T2 10:55</span></div>
+    <div class="flight"><small>RETURN · 01.19</small><strong>BX0266</strong><span>나리타 T1 19:05 → 인천 T2 22:05</span></div>
+  </div>
+</header>
+<nav class="nav" aria-label="날짜별 일정">
+  <a href="#day1">01.16 토</a><a href="#day2">01.17 일</a><a href="#day3">01.18 월</a><a href="#day4">01.19 화</a>
+</nav>
+
+<section class="day" id="day1">
+  <div class="day-head"><div><div class="day-no">DAY 01 · SATURDAY</div><h2>도쿄 도착 & 쇼핑</h2><div class="route">나리타 → 긴시초 → 오카치마치 → 긴자 → 마이하마</div></div><div class="date">1월 16일</div></div>
+  <div class="section">
+    <div class="intro">나리타 도착 후 도쿄 동부 쇼핑 명소를 둘러보고 마이하마로 이동합니다.</div>
+    <div class="timeline">
+      <div class="item"><div class="time">05:30–06:30</div><div class="plan">인천공항 이동 (벤)</div><div class="travel">60분</div></div>
+      <div class="item"><div class="time">08:35–10:55</div><div class="plan">인천 → 나리타 · TW0241</div><div class="travel">항공</div></div>
+      <div class="item"><div class="time">10:55–12:40</div><div class="plan">입국 및 타임즈 렌터카 수령</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">12:40–13:00</div><div class="plan">스시로 나리타점 이동</div><div class="travel">20분</div></div>
+      <div class="item"><div class="time">13:00–14:00</div><div class="plan">스시로 점심</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">14:00–15:10</div><div class="plan">긴시초 다이소 이동</div><div class="travel">60–70분</div></div>
+      <div class="item"><div class="time">15:10–16:10</div><div class="plan">긴시초 다이소 쇼핑</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">16:10–16:45</div><div class="plan">오카치마치 이동</div><div class="travel">25–35분</div></div>
+      <div class="item"><div class="time">16:45–18:15</div><div class="plan">니키노카시 · GU · 유니클로</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">18:15–18:40</div><div class="plan">OK 긴자점 이동</div><div class="travel">15–25분</div></div>
+      <div class="item"><div class="time">18:40–19:35</div><div class="plan">OK마트 긴자점 쇼핑</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">19:35–20:25</div><div class="plan">마이하마 호텔 이동</div><div class="travel">35–50분</div></div>
+      <div class="item"><div class="time">20:25–</div><div class="plan">체크인 및 휴식</div><div class="travel empty"> </div></div>
+    </div>
+  </div>
+  <div class="stay"><div><small>STAY · 2 NIGHTS</small><strong>Henn na Hotel Maihama Tokyo Bay</strong></div><span>1/16–1/18</span></div>
+  <details class="details"><summary>운전 경로 · 주차 · 참고사항</summary><div class="detail-body">
+    <p><strong>이동 경로</strong><br>나리타 → 스시로는 일반도로. 스시로 → 긴시초는 히가시칸토 자동차도·수도고속도로 우선. 긴시초 → 오카치마치 → 긴자는 도심 최단시간 경로. 긴자 → 마이하마는 수도고속도로 완간선 방면.</p>
+    <p><strong>참고</strong><br>렌터카 인수는 공항 셔틀 및 차량 인수시간을 포함해 여유 있게 잡았습니다. OK 긴자점은 마로니에 게이트 지하 매장으로 주차장 진입 시간을 고려하세요. 토요일 도심 정체 시 쇼핑시간을 조정할 수 있습니다.</p>
+  </div></details>
+</section>
+
+<section class="day" id="day2">
+  <div class="day-head"><div><div class="day-no">DAY 02 · SUNDAY</div><h2>도쿄 디즈니씨</h2><div class="route">마이하마 ↔ 도쿄 디즈니씨</div></div><div class="date">1월 17일</div></div>
+  <div class="section">
+    <div class="intro">하루 종일 디즈니씨를 즐기는 날. 호텔에서 택시로 이동합니다.</div>
+    <div class="timeline">
+      <div class="item"><div class="time">05:00–05:30</div><div class="plan">기상 및 준비</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">05:30–06:00</div><div class="plan">디즈니씨 이동 (택시)</div><div class="travel">10–15분</div></div>
+      <div class="item"><div class="time">06:00–09:00</div><div class="plan">입장 대기</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">09:00–12:00</div><div class="plan">오전 어트랙션 및 관광</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">12:00–13:00</div><div class="plan">점심 식사</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">13:00–16:00</div><div class="plan">어트랙션 및 테마파크 관광</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">16:00–17:00</div><div class="plan">간식 및 휴식</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">17:00–19:00</div><div class="plan">저녁 및 야간 관광</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">19:00–19:30</div><div class="plan">호텔 복귀 (택시)</div><div class="travel">10–20분</div></div>
+      <div class="item"><div class="time">19:30–</div><div class="plan">호텔 휴식</div><div class="travel empty"> </div></div>
+    </div>
+  </div>
+  <div class="stay"><div><small>STAY · 2ND NIGHT</small><strong>Henn na Hotel Maihama Tokyo Bay</strong></div><span>마이하마</span></div>
+  <details class="details"><summary>이용 참고사항</summary><div class="detail-body">
+    <p>렌터카는 호텔에 주차하고 디즈니씨 왕복은 택시를 이용합니다. 공식 개장시간과 입장 대기 상황은 방문 직전에 확인하세요. 인기 어트랙션은 공식 앱의 대기시간을 참고하고 아이들 휴식시간을 확보하는 것을 권장합니다.</p>
+  </div></details>
+</section>
+
+<section class="day" id="day3">
+  <div class="day-head"><div><div class="day-no">DAY 03 · MONDAY</div><h2>도쿄 시티 투어</h2><div class="route">아자부다이 → 하라주쿠 → 시부야 → 요코하마</div></div><div class="date">1월 18일</div></div>
+  <div class="section">
+    <div class="intro">아자부다이힐즈 매장 방문 후 하라주쿠와 시부야를 둘러보고 시부야 스카이에서 일몰을 감상합니다.</div>
+    <div class="timeline">
+      <div class="item"><div class="time">08:30–09:30</div><div class="plan">기상 및 준비</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">09:30–10:20</div><div class="plan">아자부다이힐즈 이동</div><div class="travel">40–50분</div></div>
+      <div class="item"><div class="time">10:20–11:30</div><div class="plan">아자부다이힐즈 (Comme'N TOKYO · MATTE Bottega del Cioccolato · HARBS)</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">11:30–12:15</div><div class="plan">시부야 히카리에 이동 및 주차</div><div class="travel">30–45분</div></div>
+      <div class="item"><div class="time">12:15–13:15</div><div class="plan">돈카츠 마이센 점심</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">13:15–13:40</div><div class="plan">하라주쿠 이동 (택시)</div><div class="travel">15–25분</div></div>
+      <div class="item key"><div class="time">13:40–14:40</div><div class="plan">하라주쿠 구경</div><div class="travel">1시간</div></div>
+      <div class="item"><div class="time">14:40–15:05</div><div class="plan">시부야 이동 (택시)</div><div class="travel">15–25분</div></div>
+      <div class="item key"><div class="time">15:05–16:05</div><div class="plan">시부야 구경</div><div class="travel">1시간</div></div>
+      <div class="item"><div class="time">16:05–16:20</div><div class="plan">시부야 스카이 이동 및 입장</div><div class="travel">15분</div></div>
+      <div class="item key"><div class="time">16:20–17:20</div><div class="plan">SHIBUYA SKY</div><div class="travel">1시간</div></div>
+      <div class="item"><div class="time">17:20–17:40</div><div class="plan">히카리에 주차장 복귀</div><div class="travel">20분</div></div>
+      <div class="item"><div class="time">17:40–18:40</div><div class="plan">요코하마 호텔 이동</div><div class="travel">40–60분</div></div>
+      <div class="item"><div class="time">18:40–</div><div class="plan">체크인 및 저녁</div><div class="travel empty"> </div></div>
+    </div>
+  </div>
+  <div class="stay"><div><small>STAY · 1 NIGHT</small><strong>The Yokohama Bay Hotel Tokyu</strong></div><span>1/18–1/19</span></div>
+  <div class="note"><small>SHIBUYA SKY · SUNSET</small><strong>16:20 — 17:20</strong><p>일몰 전후의 도쿄 전망을 감상하는 시간. 16:20 입장권 예약을 권장합니다.</p></div>
+  <details class="details"><summary>운전 경로 · 주차 · 예약 참고사항</summary><div class="detail-body">
+    <p><strong>이동 경로</strong><br>마이하마 → 아자부다이: 수도고속도로 우선. 아자부다이 → 시부야: 실제 최단시간 기준으로 일반도로와 유료도로 비교. 시부야 → 요코하마: 수도고속도로 우선.</p>
+    <p><strong>주차 및 예약</strong><br>아자부다이힐즈 주차 후 세 매장을 방문합니다. 시부야 히카리에에 차량을 주차하고 하라주쿠 왕복은 택시 이용. 시부야 스카이 16:20 입장권을 확보하고 관람 후 히카리에로 복귀해 차량을 회수합니다. 요코하마 호텔 주차 가능 여부와 요금을 사전에 확인하세요.</p>
+    <p><strong>일정 유의</strong><br>아자부다이힐즈 매장별 영업 시작 시간이 다를 수 있습니다. HARBS 방문은 11시 이후로 계획되어 있습니다. 시부야 스카이 1시간 관람은 일몰 전후 중심이며, 완전히 어두워진 야경까지 보기에는 짧을 수 있습니다.</p>
+  </div></details>
+</section>
+
+<section class="day" id="day4">
+  <div class="day-head"><div><div class="day-no">DAY 04 · TUESDAY</div><h2>요코하마 & 귀국</h2><div class="route">요코하마 → 우미호타루 → 나리타공항</div></div><div class="date">1월 19일</div></div>
+  <div class="section">
+    <div class="intro">피자 점심과 우미호타루를 들른 뒤 렌터카를 반납하고 귀국합니다.</div>
+    <div class="timeline">
+      <div class="item"><div class="time">08:00–09:00</div><div class="plan">기상 및 아침 식사</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">09:00–11:00</div><div class="plan">호텔 휴식 및 짐 정리</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">11:00–11:20</div><div class="plan">피자집 이동</div><div class="travel">10–20분</div></div>
+      <div class="item"><div class="time">11:20–12:20</div><div class="plan">La Figlia del Presidente 점심</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">12:20–13:10</div><div class="plan">우미호타루 이동</div><div class="travel">35–50분</div></div>
+      <div class="item"><div class="time">13:10–13:30</div><div class="plan">우미호타루 관광</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">13:30–15:00</div><div class="plan">나리타 렌터카 영업소 이동</div><div class="travel">80–90분</div></div>
+      <div class="item key"><div class="time">15:00–15:25</div><div class="plan">주유 및 렌터카 반납</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">15:25–16:05</div><div class="plan">나리타 T1 이동 (셔틀)</div><div class="travel">20–40분</div></div>
+      <div class="item"><div class="time">16:05–17:00</div><div class="plan">체크인 및 면세 절차</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">17:00–18:30</div><div class="plan">출국심사 및 탑승 준비</div><div class="travel empty"> </div></div>
+      <div class="item"><div class="time">19:05–22:05</div><div class="plan">나리타 → 인천 · BX0266</div><div class="travel">항공</div></div>
+      <div class="item"><div class="time">22:40–00:00</div><div class="plan">인천공항 → 집 (벤)</div><div class="travel">80분</div></div>
+    </div>
+  </div>
+  <div class="note"><small>RETURN FLIGHT · BX0266</small><strong>15:00 렌터카 반납 목표</strong><p>공항 이동과 출국수속 여유를 확보하기 위한 일정입니다.</p></div>
+  <details class="details"><summary>유료도로 · 렌터카 반납 · 귀국 참고사항</summary><div class="detail-body">
+    <p><strong>이동 경로</strong><br>요코하마 → 우미호타루: 수도고속도로 완간선 및 도쿄만 아쿠아라인. 우미호타루 → 나리타: 기사라즈 방면으로 나온 뒤 켄오 자동차도 및 히가시칸토 자동차도 방면을 우선 검토합니다.</p>
+    <p><strong>렌터카 반납</strong><br>타임즈 렌터카 반납 주소: 916-5 Kosuge, Narita, Chiba. 공항 외부 영업소에서 반납 후 셔틀로 나리타 T1 이동. 주유 및 셔틀 대기시간을 고려하세요.</p>
+    <p><strong>중요</strong><br>아쿠아라인 교통상황과 바람에 따라 이동시간이 크게 달라질 수 있습니다. 지연 시 우미호타루 관광을 생략하고 바로 나리타로 이동하세요. 15:00 반납 목표는 계획 기준이며, 렌터카 업체의 예약 반납 시각과 국제선 이용 안내를 최종 확인해야 합니다. 면세 관련 절차는 구매 시점의 일본 제도와 공항 안내를 확인하세요.</p>
+  </div></details>
+</section>
+
+<footer class="footer"><strong>Tokyo Family Trip 2027</strong>01.16 SAT — 01.19 TUE<br>Have a wonderful trip.</footer>
+</main>
+</body>
+</html>
